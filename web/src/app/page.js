@@ -35,12 +35,12 @@ export default function Home() {
             <a className="transition hover:text-white" href="/explore">Explore</a>
             <a className="transition hover:text-white" href="/studio">Create</a>
             <a className="transition hover:text-white" href="#community">Community</a>
-            <a className="transition hover:text-white" href="#profile">Profile</a>
+            <a className="transition hover:text-white" href="/profile">Profile</a>
           </nav>
 
           <div className="flex shrink-0 items-center gap-2 sm:gap-3">
-            <a href="#profile" className="hidden rounded-full px-4 py-2.5 text-sm font-semibold text-slate-300 transition hover:bg-white/5 hover:text-white sm:inline-flex">Log in</a>
-            <a href="#community" className="rounded-full bg-fuchsia-500 px-4 py-2.5 text-xs font-bold text-white shadow-[0_8px_30px_rgba(217,70,239,0.22)] transition hover:bg-fuchsia-400 sm:px-5 sm:text-sm">Join TIVVO <ArrowIcon /></a>
+            <a href="/login" className="hidden rounded-full px-4 py-2.5 text-sm font-semibold text-slate-300 transition hover:bg-white/5 hover:text-white sm:inline-flex">Log in</a>
+            <a href="/signup" className="rounded-full bg-fuchsia-500 px-4 py-2.5 text-xs font-bold text-white shadow-[0_8px_30px_rgba(217,70,239,0.22)] transition hover:bg-fuchsia-400 sm:px-5 sm:text-sm">Join TIVVO <ArrowIcon /></a>
           </div>
         </div>
         <nav aria-label="Mobile navigation" className="flex gap-6 overflow-x-auto border-t border-white/[0.06] px-5 py-3 text-xs font-medium text-slate-400 lg:hidden">
@@ -147,7 +147,7 @@ export default function Home() {
               <p className="text-xs font-bold tracking-[0.22em] text-fuchsia-300">TIVVO CREATOR STUDIO</p>
               <h2 className="mt-4 max-w-xl text-3xl font-black leading-tight tracking-tight sm:text-5xl">Your next idea deserves a place to grow.</h2>
               <p className="mt-5 max-w-xl text-sm leading-7 text-slate-400 sm:text-base">A creative space for planning, shaping and sharing your videos. Start with an idea and build something that is yours.</p>
-              <a href="#profile" className="mt-8 inline-flex rounded-full bg-white px-6 py-3.5 text-sm font-bold text-[#10111a] transition hover:bg-fuchsia-100">Explore the creator space <ArrowIcon /></a>
+              <a href="/studio" className="mt-8 inline-flex rounded-full bg-white px-6 py-3.5 text-sm font-bold text-[#10111a] transition hover:bg-fuchsia-100">Explore the creator space <ArrowIcon /></a>
             </div>
             <div className="relative rounded-2xl border border-white/10 bg-[#090b14]/80 p-5 shadow-2xl sm:p-6">
               <div className="flex items-center justify-between border-b border-white/[0.08] pb-4"><span className="text-sm font-bold">Creator workspace</span><span className="text-[10px] text-slate-500">STUDIO PREVIEW</span></div>
