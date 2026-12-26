@@ -33,7 +33,7 @@ export default function Home() {
           <nav aria-label="Main navigation" className="hidden items-center gap-8 text-sm font-medium text-slate-400 lg:flex">
             <a className="text-white transition hover:text-fuchsia-300" href="#home">Home</a>
             <a className="transition hover:text-white" href="/explore">Explore</a>
-            <a className="transition hover:text-white" href="#create">Create</a>
+            <a className="transition hover:text-white" href="/studio">Create</a>
             <a className="transition hover:text-white" href="#community">Community</a>
             <a className="transition hover:text-white" href="#profile">Profile</a>
           </nav>
@@ -45,8 +45,8 @@ export default function Home() {
         </div>
         <nav aria-label="Mobile navigation" className="flex gap-6 overflow-x-auto border-t border-white/[0.06] px-5 py-3 text-xs font-medium text-slate-400 lg:hidden">
           <a className="shrink-0 text-white" href="#home">Home</a>
-          <a className="shrink-0" href="#explore">Explore</a>
-          <a className="shrink-0" href="#create">Create</a>
+          <a className="shrink-0" href="/explore">Explore</a>
+          <a className="shrink-0" href="/studio">Create</a>
           <a className="shrink-0" href="#community">Community</a>
           <a className="shrink-0" href="#profile">Profile</a>
         </nav>
@@ -69,10 +69,10 @@ export default function Home() {
             Discover videos, explore new interests, create original content and connect with a community that shares your curiosity.
           </p>
           <div className="mt-9 flex flex-col gap-3 min-[420px]:flex-row">
-            <a href="#explore" className="group inline-flex items-center justify-center rounded-full bg-fuchsia-500 px-7 py-4 text-sm font-bold text-white shadow-[0_12px_38px_rgba(217,70,239,0.25)] transition hover:-translate-y-0.5 hover:bg-fuchsia-400">
+            <a href="/explore" className="group inline-flex items-center justify-center rounded-full bg-fuchsia-500 px-7 py-4 text-sm font-bold text-white shadow-[0_12px_38px_rgba(217,70,239,0.25)] transition hover:-translate-y-0.5 hover:bg-fuchsia-400">
               Explore TIVVO <ArrowIcon />
             </a>
-            <a href="#create" className="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/[0.03] px-7 py-4 text-sm font-bold text-white transition hover:border-white/30 hover:bg-white/[0.07]">
+            <a href="/studio" className="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/[0.03] px-7 py-4 text-sm font-bold text-white transition hover:border-white/30 hover:bg-white/[0.07]">
               Discover creation tools
             </a>
           </div>
@@ -171,7 +171,7 @@ export default function Home() {
       <section id="profile" className="scroll-mt-24 border-t border-white/[0.07] bg-[#070910]">
         <div className="mx-auto flex max-w-7xl flex-col gap-8 px-5 py-10 sm:flex-row sm:items-center sm:justify-between sm:px-8">
           <div><a href="#home" className="text-2xl font-black tracking-[-0.09em]"><span className="text-white">TIV</span><span className="text-fuchsia-400">VO</span></a><p className="mt-2 max-w-sm text-xs leading-6 text-slate-500">Everything in one platform. Discover, create and connect.</p></div>
-          <div className="flex flex-wrap gap-x-6 gap-y-3 text-xs text-slate-500"><a className="hover:text-white" href="#home">Home</a><a className="hover:text-white" href="#explore">Explore</a><a className="hover:text-white" href="#create">Create</a><a className="hover:text-white" href="#community">Community</a></div>
+          <div className="flex flex-wrap gap-x-6 gap-y-3 text-xs text-slate-500"><a className="hover:text-white" href="#home">Home</a><a className="hover:text-white" href="/explore">Explore</a><a className="hover:text-white" href="/studio">Create</a><a className="hover:text-white" href="#community">Community</a></div>
           <p className="text-xs text-slate-600">© 2026 TIVVO. All rights reserved.</p>
         </div>
       </section>
