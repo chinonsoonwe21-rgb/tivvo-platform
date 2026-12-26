@@ -32,7 +32,7 @@ export default function Home() {
 
           <nav aria-label="Main navigation" className="hidden items-center gap-8 text-sm font-medium text-slate-400 lg:flex">
             <a className="text-white transition hover:text-fuchsia-300" href="#home">Home</a>
-            <a className="transition hover:text-white" href="#explore">Explore</a>
+            <a className="transition hover:text-white" href="/explore">Explore</a>
             <a className="transition hover:text-white" href="#create">Create</a>
             <a className="transition hover:text-white" href="#community">Community</a>
             <a className="transition hover:text-white" href="#profile">Profile</a>
