@@ -38,9 +38,9 @@ export default function ExplorePage() {
             <Link href="/" className="text-slate-400 transition hover:text-white">Home</Link>
             <Link href="/explore" className="text-white">Explore</Link>
             <Link href="/studio" className="text-slate-400 transition hover:text-white">Create</Link>
-            <Link href="/#community" className="text-slate-400 transition hover:text-white">Community</Link>
+            <Link href="/profile" className="text-slate-400 transition hover:text-white">Profile</Link>
           </div>
-          <Link href="/#profile" className="rounded-full bg-fuchsia-500 px-4 py-2.5 text-xs font-bold transition hover:bg-fuchsia-400 sm:text-sm">Join TIVVO ↗</Link>
+          <Link href="/signup" className="rounded-full bg-fuchsia-500 px-4 py-2.5 text-xs font-bold transition hover:bg-fuchsia-400 sm:text-sm">Join TIVVO ↗</Link>
         </nav>
       </header>
 
