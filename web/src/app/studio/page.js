@@ -144,7 +144,7 @@ export default function CreatorStudioPage() {
           {notice && <p role="status" className="rounded-xl border border-fuchsia-300/20 bg-fuchsia-300/[0.06] px-4 py-3 text-xs leading-5 text-fuchsia-100">{notice}</p>}
 
           <div className="flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">
-            <Link href="/" className="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3.5 text-xs font-bold text-slate-300 transition hover:bg-white/[0.05]">Save for later</Link>
+            <Link href="/" className="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3.5 text-xs font-bold text-slate-300 transition hover:bg-white/[0.05]">Back to home</Link>
             <button type="submit" className="rounded-full bg-fuchsia-500 px-7 py-3.5 text-xs font-bold text-white shadow-lg shadow-fuchsia-950/30 transition hover:bg-fuchsia-400">Review video details ↗</button>
           </div>
         </form>
